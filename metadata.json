@@ -1,0 +1,7 @@
+{
+  "name": "YALLATRIP - Premium Egypt Travel",
+  "description": "A high-conversion, luxury tourism booking platform for international tourists visiting Hurghada and Sharm El-Sheikh.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
